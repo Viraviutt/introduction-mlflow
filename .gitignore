@@ -1,0 +1,13 @@
+mlruns
+pyenv
+tarea_7
+tarea_8
+.vscode
+.ipynb_checkpoints
+venv
+.env
+Semana_8.zip
+confusion_matrix_logreg.png
+generated_answer.txt
+generated_gemini_answer.txt
+generated_ollama_answer.txt
